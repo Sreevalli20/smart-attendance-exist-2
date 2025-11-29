@@ -1,0 +1,42 @@
+# -------------------------
+# Python Bytecode & Caches
+# -------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# -------------------------
+# Virtual Environment
+# -------------------------
+venv/
+.env/
+.venv/
+
+# -------------------------
+# Project Data & Outputs
+# -------------------------
+data/
+evidence/
+models/
+registered/
+
+# -------------------------
+# Logs & Temp Files
+# -------------------------
+*.log
+*.tmp
+*.cache/
+
+# -------------------------
+# VSCode Settings
+# -------------------------
+.vscode/
+*.code-workspace
+
+# -------------------------
+# OS Files
+# -------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
